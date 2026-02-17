@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOFTICA - Desarrollo de Software a Medida</title>
+    <meta name="description" content="SOFTICA - Desarrollo de software a medida. Páginas web, aplicaciones móviles y software de escritorio.">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="Styles/themes.css">
+</head>
+<body>
+    <!-- ============================================
+         EFECTOS DE FONDO
+         ============================================ -->
+    <div class="bg-stars"></div>
+    <div class="bg-grid"></div>
+    
+    <!-- ============================================
+         NAVEGACIÓN
+         ============================================ -->
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <div class="logo-icon"></div>
+            <span>SOFTICA</span>
+        </a>
+        
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        
+        <a href="https://wa.me/573146834789" target="_blank" class="btn-contact" rel="noopener noreferrer">
+            Contáctanos
+        </a>
+    </nav>
+    
+    <!-- ============================================
+         SECCIÓN HERO
+         ============================================ -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg"></div>
+        <div class="city-silhouette"></div>
+        
+        <!-- Iconos flotantes -->
+        <div class="floating-icons">
+            <div class="float-icon"><i class="fas fa-code"></i></div>
+            <div class="float-icon"><i class="fas fa-dollar-sign"></i></div>
+            <div class="float-icon"><i class="fas fa-globe"></i></div>
+            <div class="float-icon"><i class="fas fa-desktop"></i></div>
+        </div>
+        
+        <!-- Globo tecnológico -->
+        <div class="globe-container">
+            <div class="globe">
+                <div class="globe-ring"></div>
+                <div class="globe-ring"></div>
+                <div class="globe-ring"></div>
+                <div class="globe-inner"></div>
+            </div>
+        </div>
+        
+        <!-- Contenido principal -->
+        <div class="hero-content">
+            <div class="hero-logo">
+                <div class="hero-logo-icon">S</div>
+                <h1 class="hero-logo-text">SOFTICA</h1>
+            </div>
+            <p class="hero-subtitle">Desarrollo de Software a Medida</p>
+            <p class="hero-description">PÁGINAS WEB • APLICACIONES MÓVILES Y DE ESCRITORIO</p>
+            <a href="https://wa.me/573146834789?text=Hola%20SOFTICA,%20me%20interesa%20solicitar%20un%20presupuesto" 
+               target="_blank" 
+               class="btn-primary" 
+               rel="noopener noreferrer">
+                Solicitar Presupuesto
+            </a>
+        </div>
+    </section>
+    
+    <!-- ============================================
+         SECCIÓN SERVICIOS
+         ============================================ -->
+    <section class="services" id="servicios">
+        <header class="section-header">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <p class="section-subtitle">Soluciones Tecnológicas a tu Medida</p>
+        </header>
+        
+        <div class="services-grid">
+            <!-- Tarjeta 1: Páginas Web -->
+            <article class="service-card" onclick="app.openServiceModal('web')">
+                <div class="service-header">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="service-title-group">
+                        <h3>PÁGINAS WEB</h3>
+                        <span>Web - Mobile</span>
+                    </div>
+                </div>
+                <div class="service-image">
+                    <i class="fas fa-laptop"></i>
+                </div>
+                <div class="service-content">
+                    <h4>PÁGINAS WEB</h4>
+                    <p>Diseño y desarrollo de sitios web profesionales y atractivos optimizados para todas las plataformas.</p>
+                </div>
+            </article>
+            
+            <!-- Tarjeta 2: Aplicaciones Móviles -->
+            <article class="service-card" onclick="app.openServiceModal('mobile')">
+                <div class="service-header">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="service-title-group">
+                        <h3>APLICACIONES</h3>
+                        <span>App - Mobile</span>
+                    </div>
+                </div>
+                <div class="service-image">
+                    <i class="fas fa-mobile"></i>
+                </div>
+                <div class="service-content">
+                    <h4>APLICACIONES MÓVILES</h4>
+                    <p>Creación de apps para iOS y Android con un rendimiento rápido y una interfaz intuitiva.</p>
+                </div>
+            </article>
+            
+            <!-- Tarjeta 3: Software de Escritorio -->
+            <article class="service-card" onclick="app.openServiceModal('desktop')">
+                <div class="service-header">
+                    <div class="service-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <div class="service-title-group">
+                        <h3>SOFTWARE DE ESCRITORIO</h3>
+                        <span>Desktop - Desktop</span>
+                    </div>
+                </div>
+                <div class="service-image">
+                    <i class="fas fa-desktop"></i>
+                </div>
+                <div class="service-content">
+                    <h4>SOFTWARE EMPRESARIAL</h4>
+                    <p>Soluciones de escritorio potentes y escalables para optimizar tus procesos de negocio.</p>
+                </div>
+            </article>
+        </div>
+        
+        <!-- Estadísticas -->
+        <div class="stats-bar">
+            <span class="stat-number" id="projectCounter">+150</span>
+            <span class="stat-label">Proyectos Desarrollados</span>
+        </div>
+    </section>
+    
+    <!-- ============================================
+         SECCIÓN TESTIMONIOS
+         ============================================ -->
+    <section class="testimonial-section">
+        <article class="testimonial-card">
+            <div class="testimonial-avatar">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" 
+                     alt="Cliente satisfecho" 
+                     id="testimonialImage">
+            </div>
+            <div class="testimonial-content">
+                <h3 class="testimonial-name" id="testimonialName">Gabriel Torres</h3>
+                <p class="testimonial-text" id="testimonialText">
+                    Softica superó todas nuestras expectativas. Desarrollaron nuestra aplicación móvil con profesionalismo y rapidez excepcional.
+                </p>
+                <div class="testimonial-dots">
+                    <span class="t-dot active" onclick="app.changeTestimonial(0)"></span>
+                    <span class="t-dot" onclick="app.changeTestimonial(1)"></span>
+                    <span class="t-dot" onclick="app.changeTestimonial(2)"></span>
+                    <span class="t-dot" onclick="app.changeTestimonial(3)"></span>
+                </div>
+            </div>
+        </article>
+    </section>
+    
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer" id="contacto">
+        <div class="footer-content">
+            <a href="tel:+573146834789" class="footer-item">
+                <i class="fas fa-phone"></i>
+                <span>+57 314 683 4789</span>
+            </a>
+            <a href="mailto:info@softica.com" class="footer-item">
+                <i class="fas fa-envelope"></i>
+                <span>info@softica.com</span>
+            </a>
+            <a href="https://www.softica.com" target="_blank" class="footer-item" rel="noopener noreferrer">
+                <i class="fas fa-globe"></i>
+                <span>www.softica.com</span>
+            </a>
+        </div>
+    </footer>
+    
+    <!-- ============================================
+         CHATBOT
+         ============================================ -->
+    <div class="chatbot-container">
+        <button class="chatbot-toggle" onclick="app.toggleChatbot()" aria-label="Abrir chat">
+            <i class="fas fa-robot"></i>
+        </button>
+        
+        <div class="chatbot-window" id="chatbotWindow">
+            <header class="chatbot-header">
+                <div class="chatbot-title">
+                    <i class="fas fa-robot"></i>
+                    <span>Chatbot</span>
+                </div>
+                <button class="chatbot-close" onclick="app.toggleChatbot()" aria-label="Cerrar chat">
+                    <i class="fas fa-times"></i>
+                </button>
+            </header>
+            
+            <div class="chatbot-messages" id="chatMessages">
+                <div class="message bot">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div>
+                        <div class="message-content">
+                            Hola, soy tu asistente virtual de Softica. ¿En qué puedo ayudarte hoy?
+                        </div>
+                        <div class="quick-actions">
+                            <button class="quick-btn" onclick="app.sendQuickMessage('presupuesto')">
+                                <i class="fas fa-file-invoice-dollar"></i>
+                                Solicitar un presupuesto
+                            </button>
+                            <button class="quick-btn" onclick="app.sendQuickMessage('servicio')">
+                                <i class="fas fa-cogs"></i>
+                                Consultar sobre un servicio
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chatbot-input">
+                <input type="text" 
+                       id="chatInput" 
+                       placeholder="Escribe un mensaje..." 
+                       onkeypress="app.handleChatKeypress(event)"
+                       aria-label="Escribe tu mensaje">
+                <button class="chatbot-send" onclick="app.sendMessage()" aria-label="Enviar mensaje">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-status">
+                <div class="online-status">
+                    <span class="online-dot"></span>
+                    <span>Estamos en línea</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- ============================================
+         MODAL DE CONTACTO
+         ============================================ -->
+    <div class="modal-overlay" id="modalOverlay" onclick="app.closeModal(event)">
+        <div class="modal" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="app.closeModal()" aria-label="Cerrar modal">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <h2 id="modalTitle">Solicitar Presupuesto</h2>
+            
+            <form id="contactForm" onsubmit="app.handleFormSubmit(event)">
+                <div class="form-group">
+                    <label for="formName">Nombre completo *</label>
+                    <input type="text" 
+                           id="formName" 
+                           name="name"
+                           required 
+                           placeholder="Tu nombre completo">
+                </div>
+                
+                <div class="form-group">
+                    <label for="formEmail">Correo electrónico *</label>
+                    <input type="email" 
+                           id="formEmail" 
+                           name="email"
+                           required 
+                           placeholder="tu@email.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="formPhone">Teléfono</label>
+                    <input type="tel" 
+                           id="formPhone" 
+                           name="phone"
+                           placeholder="+57 314 683 4789">
+                </div>
+                
+                <div class="form-group">
+                    <label for="formService">Servicio de interés</label>
+                    <select id="formService" name="service">
+                        <option value="web">Desarrollo Web</option>
+                        <option value="mobile">Aplicación Móvil</option>
+                        <option value="desktop">Software de Escritorio</option>
+                        <option value="consulting">Consultoría</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="formMessage">Mensaje *</label>
+                    <textarea id="formMessage" 
+                              name="message"
+                              required 
+                              placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                </div>
+                
+                <button type="submit" class="btn-submit">Enviar Solicitud</button>
+            </form>
+        </div>
+    </div>
+    
+    <!-- ============================================
+         NOTIFICACIÓN TOAST
+         ============================================ -->
+    <div class="toast" id="toast" role="alert" aria-live="polite">
+        <i class="fas fa-check-circle"></i>
+        <span class="toast-message" id="toastMessage">Mensaje enviado correctamente</span>
+    </div>
+    
+    <!-- ============================================
+         SCRIPTS JAVASCRIPT
+         ============================================ -->
+    <script src="js/script.js"></script>
+</body>
+</html>
